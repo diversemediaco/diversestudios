@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#323035">
+  <meta name="description" content="Explore the creative expertise of Diverse Studios: video editing, content creation, social media, and creator campaigns.">
+  <title>Portfolio & Expertise — Diverse Studios</title>
+  <link rel="icon" type="image/jpeg" href="assets/diverse-logo.jpg">
+  <style>
+    :root{--bg:#323035;--ink:#F7F1E8;--paper:#796889;--white:#FFF9F0;--muted:#D1C8D7;--line:rgba(250,198,81,.28);--dark:#242227;--lime:#FAC651;--pad:clamp(20px,5vw,76px);--ease:cubic-bezier(.22,.75,.2,1)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}a{color:inherit;text-decoration:none}img,svg{display:block;max-width:100%}button{font:inherit}::selection{background:var(--lime);color:var(--ink)}
+    .shell{padding-inline:var(--pad)}.nav{position:relative;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px var(--pad);border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}.brand img{width:44px;height:44px;object-fit:contain}.brand-word{display:flex;flex-direction:column;gap:2px}.brand-word strong{font-size:12px;letter-spacing:.075em}.brand-word span{font-size:8px;font-weight:700;letter-spacing:.18em}.nav-links{display:flex;align-items:center;gap:clamp(14px,2.5vw,35px)}.nav-links a{font-size:11px;font-weight:700}.nav-links a:hover{opacity:.55}.nav-links .nav-cta{padding:11px 15px;border:1px solid var(--ink);border-radius:99px}.menu-toggle{display:none;width:42px;height:42px;background:transparent;border:1px solid var(--ink);border-radius:50%;font-size:18px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ink)}.button{min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:20px;padding:0 20px;background:var(--ink);color:var(--white);border:1px solid var(--ink);border-radius:99px;font-size:11px;font-weight:700;transition:transform .25s var(--ease),background .25s ease,color .25s ease}.button:hover{transform:translateY(-3px);background:var(--lime);color:var(--ink)}.button .arrow{font-size:17px}.button-light{background:transparent;color:var(--ink)}
+    .portfolio-hero{min-height:min(770px,88svh);padding:90px var(--pad) 70px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}.portfolio-hero:after{content:"D";position:absolute;right:-5%;bottom:-35%;font-weight:800;font-size:clamp(350px,60vw,800px);line-height:.8;letter-spacing:-.15em;color:rgba(255,255,255,.13);pointer-events:none}.hero-label{display:flex;justify-content:space-between;gap:20px}.portfolio-hero h1{position:relative;z-index:1;margin:60px 0 35px;font-size:clamp(65px,13vw,178px);font-weight:800;line-height:.79;letter-spacing:-.105em}.portfolio-hero h1 span{display:block;color:var(--white);font-style:italic}.hero-bottom{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;gap:30px}.hero-bottom p{max-width:460px;margin:0;font-size:clamp(14px,1.7vw,18px);line-height:1.65}.hero-actions{display:flex;gap:9px;flex-wrap:wrap}
+    .ticker{overflow:hidden;padding:19px 0;background:var(--dark);color:var(--white)}.ticker-track{display:flex;width:max-content;animation:roll 28s linear infinite}.ticker-track span{display:inline-flex;align-items:center;gap:25px;margin-right:25px;font-size:clamp(20px,2.8vw,34px);font-weight:800;letter-spacing:-.06em;white-space:nowrap}.ticker b{color:var(--lime)}@keyframes roll{to{transform:translateX(-50%)}}
+    .section{padding-block:clamp(75px,10vw,145px)}.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:25px;margin-bottom:45px}.section-head h2{margin:14px 0 0;font-size:clamp(45px,8vw,105px);line-height:.86;letter-spacing:-.09em}.section-head h2 em{font-style:italic}.section-head p{max-width:270px;margin:0 0 5px;color:var(--muted);font-size:12px;line-height:1.65}
+    .expertise{background:var(--paper)}.expertise-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}.expertise-card{min-height:310px;padding:clamp(23px,4vw,48px);background:var(--paper);display:flex;flex-direction:column;align-items:flex-start}.expertise-number{font-size:10px;font-weight:700;letter-spacing:.12em}.expertise-card h3{margin:50px 0 14px;font-size:clamp(30px,4.1vw,54px);line-height:.9;letter-spacing:-.075em}.expertise-card p{max-width:500px;margin:0;color:#4b4b4b;font-size:13px;line-height:1.7}.skill-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:22px}.skill-tags span{padding:8px 10px;border:1px solid var(--line);border-radius:99px;font-size:9px;font-weight:700}
+    .approach{background:var(--bg)}.approach-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;border:1px solid var(--line);background:var(--line)}.approach-card{min-height:200px;padding:23px;background:var(--bg)}.approach-card span{font-size:10px;font-weight:700}.approach-card h3{margin:50px 0 9px;font-size:23px;letter-spacing:-.06em}.approach-card p{margin:0;color:var(--muted);font-size:11px;line-height:1.65}
+    .case-studies{background:var(--dark);color:var(--white)}.case-studies .eyebrow:before{background:var(--lime)}.case-studies .section-head p{color:#c5c5c5}.case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.case-card{min-width:0}.case-art{width:100%;aspect-ratio:.95;display:flex;flex-direction:column;justify-content:space-between;padding:22px;text-align:left;color:var(--white);border:0;cursor:pointer;position:relative;overflow:hidden}.case-art:before{position:absolute;right:-7%;bottom:-25%;font-size:clamp(200px,30vw,400px);line-height:.8;font-weight:800;letter-spacing:-.15em;color:rgba(255,255,255,.1)}.case-art.one{background:#2A2A2A}.case-art.one:before{content:"01"}.case-art.two{background:#596B57}.case-art.two:before{content:"✳"}.case-art.three{background:#7B6E64}.case-art.three:before{content:"D"}.case-top,.case-bottom,.case-title{position:relative;z-index:1}.case-top,.case-bottom{display:flex;justify-content:space-between;gap:10px;font-size:8px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}.case-title{font-size:clamp(35px,5vw,63px);line-height:.84;font-weight:800;letter-spacing:-.085em;text-transform:uppercase}.case-title em{font-style:italic}.case-meta{display:flex;justify-content:space-between;gap:12px;padding-top:15px}.case-meta h3{margin:0;font-size:14px;letter-spacing:-.04em}.case-meta p{margin:5px 0 0;color:#c5c5c5;font-size:10px;line-height:1.5}.case-desc{margin:10px 0 0;color:#c5c5c5;font-size:10px;line-height:1.65}.case-note{margin-top:30px;color:#bdbdbd;font-size:10px;line-height:1.7}.case-note code{color:var(--lime)}
+    .cta{padding-block:clamp(80px,12vw,160px);background:var(--bg)}.cta-inner{display:flex;justify-content:space-between;align-items:flex-end;gap:30px}.cta h2{margin:18px 0 0;font-size:clamp(55px,11vw,145px);line-height:.81;letter-spacing:-.095em}.cta h2 em{color:var(--white);font-style:italic}.cta p{max-width:360px;font-size:13px;line-height:1.7}.footer{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px var(--pad);border-top:1px solid var(--line);flex-wrap:wrap}.footer-brand{font-size:11px;font-weight:800;letter-spacing:.08em}.footer-note{margin-top:5px;color:var(--muted);font-size:10px}.footer-links{display:flex;align-items:center;gap:15px;flex-wrap:wrap}.footer-links a{display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:700}.footer-links svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.footer-links svg .cut{fill:var(--bg);stroke:none}.back-top{width:35px;height:35px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+    @media(max-width:900px){.nav-links{gap:13px}.nav-links a{font-size:10px}.approach-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.case-card:last-child{grid-column:1/-1;width:calc(50% - 9px)}.case-title{font-size:clamp(42px,6vw,68px)}}
+    @media(max-width:640px){.nav{padding-block:12px}.brand img{width:40px;height:40px}.menu-toggle{display:grid;place-items:center}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;align-items:stretch;flex-direction:column;gap:0;padding:10px var(--pad) 18px;background:var(--bg);border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.nav-links a{padding:14px 0;border-bottom:1px solid var(--line)}.nav-links .nav-cta{margin-top:11px;text-align:center}.portfolio-hero{min-height:760px;min-height:90svh;padding-block:70px}.hero-label span:last-child{display:none}.portfolio-hero h1{font-size:clamp(60px,16vw,95px);margin:55px 0 35px}.hero-bottom,.cta-inner{align-items:flex-start;flex-direction:column}.hero-actions{margin-top:5px}.section-head{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:30px}.section-head h2{font-size:clamp(45px,13vw,76px)}.expertise-grid{grid-template-columns:1fr}.expertise-card{min-height:280px}.expertise-card h3{margin-top:38px}.approach-grid{grid-template-columns:1fr 1fr}.approach-card{padding:16px}.approach-card h3{margin-top:38px;font-size:20px}.case-grid{grid-template-columns:1fr;gap:28px}.case-card:last-child{grid-column:auto;width:100%}.case-art{aspect-ratio:1.1}.case-title{font-size:clamp(50px,14vw,75px)}.footer{align-items:flex-start;flex-direction:column}.footer-links{gap:13px}}
+  /* DS_CURSOR_FOLLOWER_START — reuse the website's existing --lime brand colour */
+  @media (hover: hover) and (pointer: fine) {
+    #ds-cursor-follower {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--lime);
+      pointer-events: none;
+      z-index: 99999;
+      opacity: 0;
+      transform: translate3d(-100px, -100px, 0) translate(-50%, -50%);
+      transition: opacity .18s ease, width .18s ease, height .18s ease;
+      will-change: transform;
+    }
+    #ds-cursor-follower.is-visible { opacity: 1; }
+    #ds-cursor-follower.is-hovering { width: 20px; height: 20px; }
+    #ds-cursor-follower.is-pressed { width: 10px; height: 10px; }
+  }
+  @media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+    #ds-cursor-follower { display: none !important; }
+  }
+  /* DS_CURSOR_FOLLOWER_END */
+
+
+    /* =============================================================
+       DIVERSE STUDIOS — DUSTY PURPLE / CHARCOAL / GOLD THEME
+       Palette sampled from the supplied visual reference.
+       ============================================================= */
+    :root {
+      --bg:#323035; --ink:#F7F1E8; --paper:#796889; --white:#FFF9F0;
+      --muted:#D1C8D7; --line:rgba(250,198,81,.28); --dark:#242227;
+      --lime:#FAC651; --gold:#FAC651; --purple:#796889;
+      --purple-light:#B5A6C0; --charcoal:#323035;
+      --pad:clamp(20px,5vw,76px); --ease:cubic-bezier(.22,.75,.2,1);
+    }
+    html,body { background:var(--bg); color:var(--ink); }
+    ::selection { background:var(--gold); color:var(--charcoal); }
+    :focus-visible { outline:2px solid var(--gold); outline-offset:4px; }
+    .nav { background:rgba(50,48,53,.84); border-bottom-color:rgba(250,198,81,.24); backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); }
+    .brand-word strong { color:var(--white); }
+    .brand-word span { color:var(--purple-light); }
+    .nav-links a { color:var(--white); }
+    .nav-links a:not(.nav-cta) { position:relative; }
+    .nav-links a:not(.nav-cta)::after { content:""; position:absolute; left:0; right:100%; bottom:-7px; height:1px; background:var(--gold); transition:right .35s var(--ease); }
+    .nav-links a:not(.nav-cta):hover::after { right:0; }
+    .nav-links .nav-cta { border-color:var(--gold); color:var(--gold); transition:background .3s ease,color .3s ease; }
+    .nav-links .nav-cta:hover { background:var(--gold); color:var(--charcoal); }
+    .menu-toggle { color:var(--gold); border-color:var(--gold); }
+    .eyebrow::before { background:var(--gold); box-shadow:0 0 12px rgba(250,198,81,.55); }
+    .button { background:var(--gold); color:var(--charcoal); border-color:var(--gold); box-shadow:0 8px 26px rgba(250,198,81,.12); }
+    .button:hover { background:var(--purple-light); border-color:var(--purple-light); color:var(--charcoal); box-shadow:0 12px 32px rgba(181,166,192,.2); }
+    .button-light { background:transparent; color:var(--gold); }
+
+    .portfolio-hero {
+      color:var(--white);
+      background:radial-gradient(ellipse at 76% 44%,rgba(121,104,137,.5),transparent 42%),
+                 radial-gradient(ellipse at 16% 88%,rgba(250,198,81,.09),transparent 36%),
+                 linear-gradient(135deg,#323035,#29272D 68%,#242227);
+    }
+    .portfolio-hero::after { color:rgba(250,198,81,.055); text-shadow:0 0 80px rgba(121,104,137,.22); animation:dsLetterDrift 19s ease-in-out infinite; }
+    .portfolio-hero h1 { color:var(--gold); text-shadow:0 14px 42px rgba(250,198,81,.08); }
+    .portfolio-hero h1 span { color:var(--purple-light); }
+    .hero-label { color:var(--white); }
+    .hero-bottom p { color:#E3DCE7; }
+    .hero-actions .button-light { color:var(--gold); border-color:rgba(250,198,81,.5); }
+    .hero-actions .button-light:hover { color:var(--charcoal); background:var(--gold); }
+
+    .ticker { background:#211F24; border-block:1px solid rgba(250,198,81,.22); }
+    .ticker b { color:var(--gold); }
+    .ticker-track { will-change:transform; }
+    .expertise { background:var(--purple); color:var(--white); }
+    .expertise .section-head h2 em { color:var(--gold); }
+    .expertise .section-head p { color:#E2D9E7; }
+    .expertise-grid { background:rgba(250,198,81,.3); border-color:rgba(250,198,81,.3); }
+    .expertise-card { background:#82718F; transition:transform .55s var(--ease),background .35s ease,box-shadow .4s ease; }
+    .expertise-card:hover { transform:translateY(-6px); background:#887796; box-shadow:0 18px 42px rgba(35,29,41,.22); }
+    .expertise-number { color:var(--gold); }
+    .expertise-card h3 { color:var(--white); }
+    .expertise-card h3::first-line { color:var(--gold); }
+    .expertise-card p { color:#F0EAF2; }
+    .skill-tags span { border-color:rgba(250,198,81,.45); color:var(--white); transition:background .3s ease,color .3s ease,transform .3s ease; }
+    .skill-tags span:hover { background:var(--gold); color:var(--charcoal); transform:translateY(-3px); }
+
+    .approach { background:var(--bg); color:var(--white); }
+    .approach .section-head h2 em { color:var(--gold); }
+    .approach .section-head p { color:#D1C8D7; }
+    .approach-grid { background:rgba(250,198,81,.28); border-color:rgba(250,198,81,.28); }
+    .approach-card { background:#3A373E; transition:transform .45s var(--ease),background .35s ease; }
+    .approach-card:hover { transform:translateY(-5px); background:#47404D; }
+    .approach-card > span { color:var(--gold); }
+    .approach-card h3 { color:var(--white); }
+    .approach-card p { color:#D1C8D7; }
+
+    .case-studies { background:#242227; color:var(--white); }
+    .case-studies .eyebrow::before { background:var(--gold); }
+    .case-studies .section-head h2 em { color:var(--gold); }
+    .case-studies .section-head p { color:#D1C8D7; }
+    .case-art { border:1px solid rgba(250,198,81,.3); box-shadow:0 12px 34px rgba(0,0,0,.2); }
+    .case-art.one { background:linear-gradient(145deg,#796889,#39333F); }
+    .case-art.two { background:linear-gradient(145deg,#FAC651,#9A773B); color:#323035; }
+    .case-art.three { background:linear-gradient(145deg,#51445D,#28252B); }
+    .case-art.two:before { color:rgba(50,48,53,.13); }
+    .case-art:hover { box-shadow:0 22px 48px rgba(0,0,0,.32); }
+    .case-meta h3 { color:var(--gold); }
+    .case-meta p, .case-desc, .case-note { color:#D1C8D7; }
+    .case-note code { color:var(--gold); }
+
+    .cta { background:var(--purple); color:var(--white); }
+    .cta .eyebrow::before { background:var(--gold); }
+    .cta h2 em { color:var(--gold); }
+    .cta p { color:#ECE5EF; }
+    .footer { background:var(--bg); border-top-color:rgba(250,198,81,.28); }
+    .footer-brand { color:var(--gold); }
+    .footer-note { color:#BFB5C5; }
+    .footer-links a { color:var(--white); transition:color .25s ease,transform .25s ease; }
+    .footer-links a:hover { color:var(--gold); transform:translateY(-2px); }
+    .back-top { color:var(--gold); border-color:rgba(250,198,81,.5); transition:background .3s ease,transform .3s ease; }
+    .back-top:hover { background:var(--gold); color:var(--charcoal); transform:translateY(-4px); }
+    #ds-cursor-follower { background:var(--gold); box-shadow:0 0 18px rgba(250,198,81,.42); mix-blend-mode:screen; }
+
+    /* Reveal and drift choreography across the portfolio page. */
+    .ds-reveal { opacity:0; transform:translate3d(0,30px,0) scale(.985); filter:blur(4px); transition:opacity .85s var(--ease),transform .85s var(--ease),filter .85s var(--ease); transition-delay:var(--reveal-delay,0ms); will-change:opacity,transform,filter; }
+    .ds-reveal.is-visible { opacity:1; transform:translate3d(0,0,0) scale(1); filter:blur(0); }
+    .portfolio-hero .hero-label { animation:dsFadeUp .8s .08s both; }
+    .portfolio-hero h1 { animation:dsHeroTitle 1s .18s both; }
+    .portfolio-hero .hero-bottom { animation:dsFadeUp .9s .38s both; }
+    .portfolio-hero::before { content:""; position:absolute; inset:-10%; pointer-events:none; background:radial-gradient(circle at 28% 48%,rgba(181,166,192,.12),transparent 28%); animation:dsAmbient 14s ease-in-out infinite alternate; }
+    .portfolio-hero > * { position:relative; z-index:1; }
+    .ticker-track { animation-timing-function:linear; }
+    .ticker:hover .ticker-track { animation-play-state:paused; }
+    .case-art, .button, .expertise-card, .approach-card { will-change:transform; }
+    .section-head h2 em { text-shadow:0 8px 28px rgba(250,198,81,.08); }
+
+    @keyframes dsFadeUp { from { opacity:0; transform:translateY(24px); filter:blur(5px); } to { opacity:1; transform:translateY(0); filter:blur(0); } }
+    @keyframes dsHeroTitle { from { opacity:0; transform:translateY(42px) scale(.985); filter:blur(9px); } to { opacity:1; transform:translateY(0) scale(1); filter:blur(0); } }
+    @keyframes dsAmbient { from { transform:translate3d(-1%,-1%,0) scale(1); } to { transform:translate3d(2%,2%,0) scale(1.07); } }
+    @keyframes dsLetterDrift { 0%,100% { transform:translateY(0) rotate(0); } 50% { transform:translateY(-18px) rotate(-2deg); } }
+    @media(max-width:640px) {
+      .nav-links { background:rgba(50,48,53,.98); border-bottom-color:rgba(250,198,81,.28); }
+      .nav-links a { color:var(--white); border-bottom-color:rgba(250,198,81,.18); }
+      .nav-links .nav-cta { border-color:var(--gold); }
+      .portfolio-hero { background-position:center; }
+      .portfolio-hero h1 { font-size:clamp(60px,16vw,95px); }
+      .expertise-card { background:#82718F; }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      *,*::before,*::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; }
+      .ds-reveal,.ds-reveal.is-visible { opacity:1!important; transform:none!important; filter:none!important; }
+    }
+
+  </style>
+  <link rel="stylesheet" href="assets/site-polish.css">
+</head>
+<body id="top">
+  <div id="ds-cursor-follower" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="brand" href="index.html" aria-label="Diverse Studios home"><img src="assets/diverse-logo.jpg" alt="Diverse Studios logo"><span class="brand-word"><strong>DIVERSE STUDIOS</strong><span>DESIGN · CREATE · EDIT</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation"><a href="index.html#work">Work</a><a href="portfolio.html">Portfolio</a><a href="index.html#services">Services</a><a href="index.html#collaborators">Collaborators</a><a class="nav-cta" href="index.html#contact">Start a project ↗</a></nav>
+  </header>
+  <main>
+    <section class="portfolio-hero">
+      <div class="hero-label"><span class="eyebrow">Diverse Studios · Portfolio</span><span class="eyebrow">Creative partner for ambitious brands</span></div>
+      <h1>We make<br><span>good ideas</span> matter.</h1>
+      <div class="hero-bottom"><p>From the first frame to the final post, we bring storytelling, design, and social-first thinking together to help brands show up with more character.</p><div class="hero-actions"><a class="button" href="#expertise">What we do <span class="arrow">↓</span></a><a class="button button-light" href="index.html#contact">Start a project <span class="arrow">↗</span></a></div></div>
+    </section>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Creative direction <b>✳</b> Video that holds attention <b>✳</b> Social-first thinking <b>✳</b> Creative direction <b>✳</b> Video that holds attention <b>✳</b> Social-first thinking <b>✳</b></span><span>Creative direction <b>✳</b> Video that holds attention <b>✳</b> Social-first thinking <b>✳</b> Creative direction <b>✳</b> Video that holds attention <b>✳</b> Social-first thinking <b>✳</b></span></div></div>
+    <section class="section expertise shell" id="expertise">
+      <div class="section-head"><div><span class="eyebrow">What we’re good at</span><h2>Our kind of<br><em>creative.</em></h2></div><p>Choose one piece of the puzzle or bring us in as a creative partner across the whole journey.</p></div>
+      <div class="expertise-grid">
+        <article class="expertise-card"><span class="expertise-number">01 / VIDEO</span><h3>Editing with<br>intention.</h3><p>We shape footage into stories that hold attention—short-form edits, longer videos, clean pacing, sound, captions, colour, and platform-ready exports.</p><div class="skill-tags"><span>Reels & Shorts</span><span>YouTube videos</span><span>Sound & pacing</span><span>Colour finishing</span></div></article>
+        <article class="expertise-card"><span class="expertise-number">02 / CONTENT</span><h3>Ideas worth<br>stopping for.</h3><p>We turn brand goals into content directions: concepts, creative references, content calendars, thumbnails, campaign assets, and repeatable content formats.</p><div class="skill-tags"><span>Concepts</span><span>Content planning</span><span>Creative direction</span><span>Thumbnails</span></div></article>
+        <article class="expertise-card"><span class="expertise-number">03 / SOCIAL</span><h3>A presence with<br>personality.</h3><p>We help make social channels feel coherent and active, from the voice and visual rhythm to planned posts, publishing support, and ongoing optimisation.</p><div class="skill-tags"><span>Social strategy</span><span>Publishing support</span><span>Channel consistency</span><span>Performance review</span></div></article>
+        <article class="expertise-card"><span class="expertise-number">04 / CREATOR CAMPAIGNS</span><h3>The right people.<br>The right story.</h3><p>We can support influencer discovery, creator coordination, campaign briefs, deliverable planning, and creative that feels natural to the audience.</p><div class="skill-tags"><span>Creator research</span><span>Campaign briefs</span><span>Coordination</span><span>Content direction</span></div></article>
+      </div>
+    </section>
+    <section class="section approach shell">
+      <div class="section-head"><div><span class="eyebrow">How we think</span><h2>Good craft.<br><em>Clear intent.</em></h2></div><p>Every deliverable should have a job to do. We aim for work that looks sharp and serves the bigger goal.</p></div>
+      <div class="approach-grid"><article class="approach-card"><span>01 / UNDERSTAND</span><h3>Start with why.</h3><p>Audience, objective, message, references, and what success should look like.</p></article><article class="approach-card"><span>02 / SHAPE</span><h3>Find the angle.</h3><p>A clear creative direction before production time gets spent.</p></article><article class="approach-card"><span>03 / CRAFT</span><h3>Make it land.</h3><p>Thoughtful pacing, design details, sound, and platform-aware delivery.</p></article><article class="approach-card"><span>04 / REFINE</span><h3>Make it better.</h3><p>Useful feedback rounds, organised exports, and a clean handoff.</p></article></div>
+    </section>
+    <section class="section case-studies shell" id="case-studies">
+      <div class="section-head"><div><span class="eyebrow">Selected collaborations</span><h2>Good work,<br><em>together.</em></h2></div><p>The portfolio currently highlights our studio capabilities. Client case studies will appear here once approved work is supplied.</p></div>
+      <div class="case-grid">
+        <article class="case-card"><button class="case-art one" type="button" data-video="" data-title="CLIENT NAME 01 — Case study"><span class="case-top"><span>CASE STUDY / 01</span><span>VIDEO</span></span><span class="case-title">The best<br><em>cut.</em></span><span class="case-bottom">Insert a video link in data-video ↗</span></button><div class="case-meta"><div><h3>CLIENT NAME 01</h3><p>Replace with company + project name</p></div></div><p class="case-desc">Add the brief, what you delivered, your role, and the outcome you can substantiate.</p></article>
+        <article class="case-card"><button class="case-art two" type="button" data-video="" data-title="CLIENT NAME 02 — Case study"><span class="case-top"><span>CASE STUDY / 02</span><span>CONTENT</span></span><span class="case-title">Made to<br><em>connect.</em></span><span class="case-bottom">Insert a video link in data-video ↗</span></button><div class="case-meta"><div><h3>CLIENT NAME 02</h3><p>Replace with company + project name</p></div></div><p class="case-desc">Describe the content or campaign, your creative approach, and why it was a good fit.</p></article>
+        <article class="case-card"><button class="case-art three" type="button" data-video="" data-title="CLIENT NAME 03 — Case study"><span class="case-top"><span>CASE STUDY / 03</span><span>SOCIAL</span></span><span class="case-title">Built for<br><em>the feed.</em></span><span class="case-bottom">Insert a video link in data-video ↗</span></button><div class="case-meta"><div><h3>CLIENT NAME 03</h3><p>Replace with company + project name</p></div></div><p class="case-desc">Add a summary of your social deliverables and a metric only if you have permission to share it.</p></article>
+      </div>
+      <p class="case-note">EDIT THIS PAGE: search for “CLIENT NAME” to update the company labels. Add a YouTube, Vimeo, MP4 or WebM URL to each card’s <code>data-video=""</code> attribute. The main page portfolio has the same easy-edit pattern.</p>
+    </section>
+    <section class="cta shell"><div class="cta-inner"><div><span class="eyebrow">Have a project in mind?</span><h2>Let’s make<br><em>it count.</em></h2></div><div><p>Tell us the goal, the deadline, and the sort of work you want to create. We’ll start with a useful conversation.</p><a class="button" href="index.html#contact">Talk to Diverse Studios <span class="arrow">↗</span></a></div></div></section>
+  </main>
+  <footer class="footer"><div><div class="footer-brand">DIVERSE STUDIOS © <span id="year"></span></div><div class="footer-note">Design with intent. Create with feeling.</div></div><div class="footer-links" aria-label="Diverse Studios social profiles">
+    <a href="#" data-social="instagram" aria-label="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>Instagram</a>
+    <a href="#" data-social="youtube" aria-label="YouTube"><svg viewBox="0 0 576 512" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg>YouTube</a>
+    <a href="#" data-social="linkedin" aria-label="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg>LinkedIn</a>
+    <a href="#" data-social="pinterest" aria-label="Pinterest"><svg viewBox="0 0 496 512" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M496 256c0 137-111 248-248 248-25.6 0-50.2-3.9-73.4-11.1 10.1-16.5 25.2-43.5 30.8-65 3-11.6 15.4-59 15.4-59 8.1 15.4 31.7 28.5 56.8 28.5 74.8 0 128.7-68.8 128.7-154.3 0-81.9-66.9-143.2-152.9-143.2-107 0-163.9 71.8-163.9 150.1 0 36.4 19.4 81.7 50.3 96.1 4.7 2.2 7.2 1.2 8.3-3.3.8-3.4 5-20.3 6.9-28.1.6-2.5.3-4.7-1.7-7.1-10.1-12.5-18.3-35.3-18.3-56.6 0-54.7 41.4-107.6 112-107.6 60.9 0 103.6 41.5 103.6 100.9 0 67.1-33.9 113.6-78 113.6-24.3 0-42.6-20.1-36.7-44.8 7-29.5 20.5-61.3 20.5-82.6 0-19-10.2-34.9-31.4-34.9-24.9 0-44.9 25.7-44.9 60.2 0 22 7.4 36.8 7.4 36.8s-24.5 103.8-29 123.2c-5 21.4-3 51.6-.9 71.2C65.4 450.9 0 361.1 0 256 0 119 111 8 248 8s248 111 248 248z"/></svg>Pinterest</a>
+    <a href="#" data-social="reddit" aria-label="Reddit"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M0 256C0 114.6 114.6 0 256 0S512 114.6 512 256s-114.6 256-256 256L37.1 512c-13.7 0-20.5-16.5-10.9-26.2L75 437C28.7 390.7 0 326.7 0 256zM349.6 153.6c23.6 0 42.7-19.1 42.7-42.7s-19.1-42.7-42.7-42.7c-20.6 0-37.8 14.6-41.8 34c-34.5 3.7-61.4 33-61.4 68.4l0 .2c-37.5 1.6-71.8 12.3-99 29.1c-10.1-7.8-22.8-12.5-36.5-12.5c-33 0-59.8 26.8-59.8 59.8c0 24 14.1 44.6 34.4 54.1c2 69.4 77.6 125.2 170.6 125.2s168.7-55.9 170.6-125.3c20.2-9.6 34.1-30.2 34.1-54c0-33-26.8-59.8-59.8-59.8c-13.7 0-26.3 4.6-36.4 12.4c-27.4-17-62.1-27.7-100-29.1l0-.2c0-25.4 18.9-46.5 43.4-49.9l0 0c4.4 18.8 21.3 32.8 41.5 32.8zM177.1 246.9c16.7 0 29.5 17.6 28.5 39.3s-13.5 29.6-30.3 29.6s-31.4-8.8-30.4-30.5s15.4-38.3 32.1-38.3zm190.1 38.3c1 21.7-13.7 30.5-30.4 30.5s-29.3-7.9-30.3-29.6c-1-21.7 11.8-39.3 28.5-39.3s31.2 16.6 32.1 38.3zm-48.1 56.7c-10.3 24.6-34.6 41.9-63 41.9s-52.7-17.3-63-41.9c-1.2-2.9 .8-6.2 3.9-6.5c18.4-1.9 38.3-2.9 59.1-2.9s40.7 1 59.1 2.9c3.1 .3 5.1 3.6 3.9 6.5z"/></svg>Reddit</a>
+  </div><a class="back-top" href="#top" aria-label="Back to top">↑</a></footer>
+  <script>
+    // Change these profile URLs whenever you are ready to launch.
+    const SOCIAL_LINKS = { instagram: '#', youtube: '#', linkedin: '#', pinterest: '#', reddit: '#' };
+    const navToggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav-links');
+    navToggle.addEventListener('click', () => { const open = nav.classList.toggle('open'); navToggle.textContent = open ? '×' : '☰'; navToggle.setAttribute('aria-expanded', String(open)); });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { nav.classList.remove('open'); navToggle.textContent = '☰'; navToggle.setAttribute('aria-expanded', 'false'); }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.querySelectorAll('[data-social]').forEach(link => { const url = SOCIAL_LINKS[link.dataset.social]; if (url && url !== '#') { link.href = url; link.target = '_blank'; link.rel = 'noopener noreferrer'; } else { link.addEventListener('click', e => { e.preventDefault(); alert('Add your real profile URL in SOCIAL_LINKS near the bottom of portfolio.html.'); }); } });
+    // Preview cards support public video URLs and local media file paths; replace empty data-video attributes.
+    function embed(url){try{const u=new URL(url);if(u.hostname.includes('youtu.be'))return 'https://www.youtube-nocookie.com/embed/'+u.pathname.slice(1);if(u.hostname.includes('youtube.com'))return 'https://www.youtube-nocookie.com/embed/'+(u.searchParams.get('v')||u.pathname.split('/').pop());if(u.hostname.includes('vimeo.com'))return 'https://player.vimeo.com/video/'+u.pathname.split('/').filter(Boolean).pop();}catch(e){}return '';}
+    document.querySelectorAll('.case-art').forEach(button=>button.addEventListener('click',()=>{const url=(button.dataset.video||'').trim();if(!url){alert('Add your work video URL to this card’s data-video attribute in portfolio.html.');return;}const emb=embed(url);if(emb){window.open(emb,'_blank','noopener');}else{window.open(url,'_blank','noopener');}}));
+  </script>
+
+  <script>
+    /* DIVERSE STUDIOS — smooth scroll reveals with gentle stagger */
+    (() => {
+      const targets = document.querySelectorAll(
+        '.portfolio-hero .hero-label, .portfolio-hero h1, .portfolio-hero .hero-bottom, ' +
+        '.section-head, .expertise-card, .approach-card, .case-card, .cta-inner'
+      );
+      targets.forEach((item, index) => {
+        if (item.matches('.portfolio-hero .hero-label, .portfolio-hero h1, .portfolio-hero .hero-bottom')) return;
+        item.classList.add('ds-reveal');
+        item.style.setProperty('--reveal-delay', `${(index % 4) * 80}ms`);
+      });
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduced || !('IntersectionObserver' in window)) {
+        targets.forEach(item => item.classList.add('is-visible'));
+        return;
+      }
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.14, rootMargin: '0px 0px -5% 0px' });
+      targets.forEach(item => {
+        if (item.classList.contains('ds-reveal')) observer.observe(item);
+      });
+    })();
+  </script>
+  <script>
+    /* DS_CURSOR_FOLLOWER_START — cursor follower only; existing site scripts are untouched */
+    (() => {
+      const dot = document.getElementById('ds-cursor-follower');
+      if (!dot || !window.matchMedia('(hover: hover) and (pointer: fine)').matches || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      let x = -100;
+      let y = -100;
+      let frame = 0;
+      const move = (event) => {
+        x = event.clientX;
+        y = event.clientY;
+        dot.classList.add('is-visible');
+        if (frame) return;
+        frame = requestAnimationFrame(() => {
+          dot.style.transform = `translate3d(${x}px, ${y}px, 0) translate(-50%, -50%)`;
+          frame = 0;
+        });
+      };
+      document.addEventListener('pointermove', move, { passive: true });
+      document.addEventListener('pointerdown', () => dot.classList.add('is-pressed'), { passive: true });
+      document.addEventListener('pointerup', () => dot.classList.remove('is-pressed'), { passive: true });
+      document.addEventListener('pointerover', (event) => {
+        const target = event.target;
+        dot.classList.toggle('is-hovering', target instanceof Element && Boolean(target.closest('a, button, input, select, textarea, [role="button"], .work-visual, .client-work-visual, .case-art')));
+      }, { passive: true });
+      document.addEventListener('pointerleave', () => dot.classList.remove('is-visible'), { passive: true });
+      document.addEventListener('pointerenter', () => dot.classList.remove('is-visible'), { passive: true });
+    })();
+    /* DS_CURSOR_FOLLOWER_END */
+  </script>
+</body>
+</html>
